@@ -2,7 +2,7 @@
 ## 1. Import von Daten aus Biller 1.9x
 Wenn Sie Daten aus einer früheren Version von Biller importieren möchten, müssen Sie zunächst eine Dummy Firma anlegen, damit Sie zum Importmenü kommen.
 Dieses Menü finden Sie unter "Einstellungen" -> "Importieren". Wählen Sie als Ordner das Installationsverzeichnis der älteren Version von Biller (nicht das Unterverzeichnis "Firma" auswählen) und klicken Sie auf "Daten importieren". Nach einer kurzen Zeit ist der Vorgang abgeschlossen.
-Sie können die Firma jetzt wechseln, indem Sie auf "Menü" -> "Firma wechseln" den Button hinter der gewünschten Firma klicken. **Momentan muss das Programm danach noch neu gestartet werden, damit keine doppelten Menüeinträge erscheinen**
+Sie können die Firma jetzt wechseln, indem Sie auf "Menü" -> "Firma wechseln" den Button hinter der gewünschten Firma klicken.
 
 ## Anlegen einer neuen Firma
 ### Firmendaten
