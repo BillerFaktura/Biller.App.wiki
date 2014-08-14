@@ -6,7 +6,7 @@ Sie können die Firma jetzt wechseln, indem Sie auf "Menü" -> "Firma wechseln" 
 
 ## Anlegen einer neuen Firma
 ### Firmendaten
-Geben Sie auf dem Startbildschirm alle bekannten Firmendaten ein. Die Kleinunternehmerregelung kann noch nicht verwendet werden.
+Geben Sie auf dem Startbildschirm alle bekannten Firmendaten ein.
 ### Einstellungen
 Unter Einstellungen müssen Sie jetzt Verkaufseinheiten und Steuerklassen anlegen. Zahlungsmöglichkeiten und Versandoptionen sind optional.
 
