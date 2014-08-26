@@ -1,5 +1,6 @@
 # Changelog
 ## Beta 4
+[Downloadseite](https://github.com/LastElb/Biller.App/releases/tag/Beta4)
 * Verbesserungen zur Stabilität und Erweiterbarkeit des Programms
 
 ## Beta 3
