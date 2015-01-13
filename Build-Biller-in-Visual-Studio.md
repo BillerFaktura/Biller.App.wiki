@@ -3,9 +3,9 @@ Download the following projects:
 * [Biller.App](https://github.com/BillerFaktura/Biller.App)
 * [Biller.Core](https://github.com/BillerFaktura/Biller.Core)
 * [Biller.Controls](https://github.com/BillerFaktura/Biller.Controls)
+* [Biller.XDatabase](https://github.com/BillerFaktura/Biller.XDatabase) (for the database)
 
 Additionally you can download following plugins
-* [Biller.XDatabase](https://github.com/BillerFaktura/Biller.XDatabase)
 * [Biller.OrderTypes](https://github.com/BillerFaktura/Biller.OrderTypes)
 
 Unpack the Biller.App package and insert the other ones in that way, they fit the project tree (open the project in VS and see the properties page of a subproject to get the correct project path).
