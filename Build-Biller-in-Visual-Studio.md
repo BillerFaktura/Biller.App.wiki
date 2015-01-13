@@ -6,7 +6,7 @@ Download the following projects:
 * [Biller.XDatabase](https://github.com/BillerFaktura/Biller.XDatabase) (for the database)
 
 Additionally you can download following plugins
-* [Biller.OrderTypes](https://github.com/BillerFaktura/Biller.OrderTypes)
+* [Biller.OrderTypes](https://github.com/BillerFaktura/Biller.OrderTypes) (to create and read invoices, offers and dockets)
 
 Unpack the Biller.App package and insert the other ones in that way, they fit the project tree (open the project in VS and see the properties page of a subproject to get the correct project path).
 
